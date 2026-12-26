@@ -9,8 +9,9 @@
 6. Всё, что покажется лишним в сборке, безболезненно сносится простым удалением папки с содержимым.
 7. Полной портабельности добиться невозможно. Часть программ неизбежно мусорит либо в реестре, либо в профиле. Где смог - заземлил выхлоп на папку %TEMP%.
 
-<img width="3840" height="2100" alt="Scr20261226-212458" src="https://github.com/user-attachments/assets/990a1544-792a-4e55-b2b4-201b04f77e3a" />
 <img width="3840" height="2103" alt="Scr20261226-211842" src="https://github.com/user-attachments/assets/92200603-3937-4552-9d0a-80e5b8a10ea2" />
+
+<img width="3840" height="2100" alt="Scr20261226-210815" src="https://github.com/user-attachments/assets/9e40732a-5c8c-4366-85e3-600ac1e7319f" />
 <img width="3840" height="2100" alt="Scr20261226-211043" src="https://github.com/user-attachments/assets/711773fe-3b8e-4e25-9c3e-7e14e67301ac" />
 <img width="3840" height="2100" alt="Scr20261226-211033" src="https://github.com/user-attachments/assets/42a99635-8e87-40a5-a8fa-a6ee0632c739" />
 <img width="3840" height="2100" alt="Scr20261226-211027" src="https://github.com/user-attachments/assets/cdde88f1-dec6-43f9-b4c4-747bbd4a2568" />
@@ -20,4 +21,5 @@
 <img width="3840" height="2100" alt="Scr20261226-211002" src="https://github.com/user-attachments/assets/0f298906-6491-487e-9362-0e24c39cb03d" />
 <img width="3840" height="2100" alt="Scr20261226-210955" src="https://github.com/user-attachments/assets/2c2e6e02-8194-410a-acd9-9e4a5688538e" />
 <img width="3840" height="2100" alt="Scr20261226-210945" src="https://github.com/user-attachments/assets/daf849ad-9a89-4aa4-b7b9-2d882752cd55" />
-<img width="3840" height="2100" alt="Scr20261226-210815" src="https://github.com/user-attachments/assets/9e40732a-5c8c-4366-85e3-600ac1e7319f" />
+
+<img width="3840" height="2100" alt="Scr20261226-212458" src="https://github.com/user-attachments/assets/990a1544-792a-4e55-b2b4-201b04f77e3a" />
