@@ -1,24 +1,24 @@
 Windows Registry Editor Version 5.00
 
-;; Очистить полностью меню корзины
+;; ГЋГ·ГЁГ±ГІГЁГІГј ГЇГ®Г«Г­Г®Г±ГІГјГѕ Г¬ГҐГ­Гѕ ГЄГ®Г°Г§ГЁГ­Г»
 [-HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell]
 
-;; Добавление пункта CCleaner
-[-HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Открыть CCleaner...]
-[HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Открыть CCleaner...]
+;; Г„Г®ГЎГ ГўГ«ГҐГ­ГЁГҐ ГЇГіГ­ГЄГІГ  CCleaner
+[-HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\ГЋГІГЄГ°Г»ГІГј CCleaner...]
+[HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\ГЋГІГЄГ°Г»ГІГј CCleaner...]
 "CCRBType"=dword:00000002
 "Icon"="C:\\TotalCmd\\_System\\CCleaner\\CCleaner64.exe"
-[HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Открыть CCleaner...\command]
+[HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\ГЋГІГЄГ°Г»ГІГј CCleaner...\command]
 @="C:\\TotalCmd\\_System\\CCleaner\\CCleaner64.exe"
 
-[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Открыть CCleaner...]
-[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Открыть CCleaner...]
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\ГЋГІГЄГ°Г»ГІГј CCleaner...]
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\ГЋГІГЄГ°Г»ГІГј CCleaner...]
 "CCRBType"=dword:00000002
 "Icon"="C:\\TotalCmd\\_System\\CCleaner\\CCleaner64.exe"
-[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Открыть CCleaner...\command]
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\ГЋГІГЄГ°Г»ГІГј CCleaner...\command]
 @="C:\\TotalCmd\\_System\\CCleaner\\CCleaner64.exe"
 
-;; Настройка 9 пунктов Modern Cleaner
+;; ГЌГ Г±ГІГ°Г®Г©ГЄГ  9 ГЇГіГ­ГЄГІГ®Гў Modern Cleaner
 [-HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner]
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner]
 "Icon"="C:\\TotalCmd\\_System\\ModernTweaker_b.exe"
@@ -34,109 +34,109 @@ Windows Registry Editor Version 5.00
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell]
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\0]
-"MUIVerb"="0. Завершение фоновых процессов"
+"MUIVerb"="0. Г‡Г ГўГҐГ°ГёГҐГ­ГЁГҐ ГґГ®Г­Г®ГўГ»Гµ ГЇГ°Г®Г¶ГҐГ±Г±Г®Гў"
 "Icon"="imageres.dll,162"
 "s"=""
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\0\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl0 -s"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\0]
-"MUIVerb"="0. Завершение фоновых процессов"
+"MUIVerb"="0. Г‡Г ГўГҐГ°ГёГҐГ­ГЁГҐ ГґГ®Г­Г®ГўГ»Гµ ГЇГ°Г®Г¶ГҐГ±Г±Г®Гў"
 "Icon"="imageres.dll,162"
 "s"=""
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\0\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl0 -s"
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\1]
-"MUIVerb"="1. Очистка оперативной памяти"
+"MUIVerb"="1. ГЋГ·ГЁГ±ГІГЄГ  Г®ГЇГҐГ°Г ГІГЁГўГ­Г®Г© ГЇГ Г¬ГїГІГЁ"
 "Icon"="imageres.dll,29"
 "s"=""
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\1\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl1 -s"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\1]
-"MUIVerb"="1. Очистка оперативной памяти"
+"MUIVerb"="1. ГЋГ·ГЁГ±ГІГЄГ  Г®ГЇГҐГ°Г ГІГЁГўГ­Г®Г© ГЇГ Г¬ГїГІГЁ"
 "Icon"="imageres.dll,29"
 "s"=""
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\1\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl1 -s"
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\2]
-"MUIVerb"="2. Очистка системы от кэша и мусора"
+"MUIVerb"="2. ГЋГ·ГЁГ±ГІГЄГ  Г±ГЁГ±ГІГҐГ¬Г» Г®ГІ ГЄГЅГёГ  ГЁ Г¬ГіГ±Г®Г°Г "
 "Icon"="imageres.dll,245"
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\2\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl2"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\2]
-"MUIVerb"="2. Очистка системы от кэша и мусора"
+"MUIVerb"="2. ГЋГ·ГЁГ±ГІГЄГ  Г±ГЁГ±ГІГҐГ¬Г» Г®ГІ ГЄГЅГёГ  ГЁ Г¬ГіГ±Г®Г°Г "
 "Icon"="imageres.dll,245"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\2\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl2"
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\3]
-"MUIVerb"="3. Очистка папок от разного мусора"
+"MUIVerb"="3. ГЋГ·ГЁГ±ГІГЄГ  ГЇГ ГЇГ®ГЄ Г®ГІ Г°Г Г§Г­Г®ГЈГ® Г¬ГіГ±Г®Г°Г "
 "Icon"="imageres.dll,292"
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\3\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl3"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\3]
-"MUIVerb"="3. Очистка папок от разного мусора"
+"MUIVerb"="3. ГЋГ·ГЁГ±ГІГЄГ  ГЇГ ГЇГ®ГЄ Г®ГІ Г°Г Г§Г­Г®ГЈГ® Г¬ГіГ±Г®Г°Г "
 "Icon"="imageres.dll,292"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\3\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl3"
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\4]
-"MUIVerb"="4. Очистка реестра от разного мусора"
+"MUIVerb"="4. ГЋГ·ГЁГ±ГІГЄГ  Г°ГҐГҐГ±ГІГ°Г  Г®ГІ Г°Г Г§Г­Г®ГЈГ® Г¬ГіГ±Г®Г°Г "
 "Icon"="imageres.dll,106"
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\4\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl4"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\4]
-"MUIVerb"="4. Очистка реестра от разного мусора"
+"MUIVerb"="4. ГЋГ·ГЁГ±ГІГЄГ  Г°ГҐГҐГ±ГІГ°Г  Г®ГІ Г°Г Г§Г­Г®ГЈГ® Г¬ГіГ±Г®Г°Г "
 "Icon"="imageres.dll,106"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\4\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl4"
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\5]
-"MUIVerb"="5. Очистка хранилища после обновления"
+"MUIVerb"="5. ГЋГ·ГЁГ±ГІГЄГ  ГµГ°Г Г­ГЁГ«ГЁГ№Г  ГЇГ®Г±Г«ГҐ Г®ГЎГ­Г®ГўГ«ГҐГ­ГЁГї"
 "Icon"="imageres.dll,158"
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\5\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl5"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\5]
-"MUIVerb"="5. Очистка хранилища после обновления"
+"MUIVerb"="5. ГЋГ·ГЁГ±ГІГЄГ  ГµГ°Г Г­ГЁГ«ГЁГ№Г  ГЇГ®Г±Г«ГҐ Г®ГЎГ­Г®ГўГ«ГҐГ­ГЁГї"
 "Icon"="imageres.dll,158"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\5\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl5"
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\6]
-"MUIVerb"="6. Очистка DNS-кэша"
+"MUIVerb"="6. ГЋГ·ГЁГ±ГІГЄГ  DNS-ГЄГЅГёГ "
 "Icon"="imageres.dll,318"
 "s"=""
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\6\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl6 -s"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\6]
-"MUIVerb"="6. Очистка DNS-кэша"
+"MUIVerb"="6. ГЋГ·ГЁГ±ГІГЄГ  DNS-ГЄГЅГёГ "
 "Icon"="imageres.dll,318"
 "s"=""
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\6\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl6 -s"
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\7]
-"MUIVerb"="7. Очистка буфера обмена"
+"MUIVerb"="7. ГЋГ·ГЁГ±ГІГЄГ  ГЎГіГґГҐГ°Г  Г®ГЎГ¬ГҐГ­Г "
 "Icon"="imageres.dll,322"
 "s"=""
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\7\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl7 -s"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\7]
-"MUIVerb"="7. Очистка буфера обмена"
+"MUIVerb"="7. ГЋГ·ГЁГ±ГІГЄГ  ГЎГіГґГҐГ°Г  Г®ГЎГ¬ГҐГ­Г "
 "Icon"="imageres.dll,322"
 "s"=""
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\7\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\" -cl7 -s"
 
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\8]
-"MUIVerb"="Запуск твикера ModernTweaker"
+"MUIVerb"="Г‡Г ГЇГіГ±ГЄ ГІГўГЁГЄГҐГ°Г  ModernTweaker"
 "Icon"="C:\\TotalCmd\\_System\\ModernTweaker_b.exe"
 "CommandFlags"=dword:00000020
 [HKEY_CLASSES_ROOT\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\8\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\""
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\8]
-"MUIVerb"="Запуск твикера ModernTweaker"
+"MUIVerb"="Г‡Г ГЇГіГ±ГЄ ГІГўГЁГЄГҐГ°Г  ModernTweaker"
 "Icon"="C:\\TotalCmd\\_System\\ModernTweaker_b.exe"
 [HKEY_CURRENT_USER\SOFTWARE\Classes\CLSID\{645FF040-5081-101B-9F08-00AA002F954E}\shell\Modern Cleaner\shell\8\command]
 @="\"C:\\TotalCmd\\_System\\ModernTweaker_b.exe\""
