@@ -1,0 +1,66 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontSubstitutes]
+"Arial Cyr,0"="Roboto Condensed Regular,204"
+"Arial Baltic,186"="Roboto Condensed Regular,186"
+"Arial CE,238"="Roboto Condensed Regular,238"
+"Arial CYR,204"="Roboto Condensed Regular,204"
+"Arial Greek,161"="Roboto Condensed Regular,161"
+"Arial TUR,162"="Roboto Condensed Regular,162"
+"Courier,0"="Cascadia Code,204"
+"Courier New Cyr,0"="Cascadia Code,204"
+"Courier New Baltic,186"="Cascadia Code,186"
+"Courier New CE,238"="Cascadia Code,238"
+"Courier New CYR,204"="Cascadia Code,204"
+"Courier New Greek,161"="Cascadia Code,161"
+"Courier New TUR,162"="Cascadia Code,162"
+"Tms Rmn"="Roboto Condensed Regular"
+"MS Sans Serif,0"="Roboto Condensed Regular,204"
+"MS Serif,0"="Roboto Condensed Regular,204"
+"MS Shell Dlg"="Roboto Condensed Regular"
+"MS Shell Dlg 2"="Roboto Condensed Regular"
+"Tms Rmn,0"="Roboto Condensed Regular,204"
+"Segoe UI"="Roboto Condensed Regular"
+
+[HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics]
+"BorderWidth"="-15"
+"CaptionFont"=hex:e8,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,\
+  00,00,00,01,00,00,05,00,52,00,6f,00,62,00,6f,00,74,00,6f,00,20,00,43,00,6f,\
+  00,6e,00,64,00,65,00,6e,00,73,00,65,00,64,00,00,00,00,00,00,00,00,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+"CaptionHeight"="-330"
+"CaptionWidth"="-330"
+"IconFont"=hex:ea,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,\
+  00,00,cc,00,00,00,00,52,00,6f,00,62,00,6f,00,74,00,6f,00,20,00,43,00,6f,00,\
+  6e,00,64,00,65,00,6e,00,73,00,65,00,64,00,20,00,4c,00,69,00,67,00,68,00,74,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+"IconTitleWrap"="1"
+"MenuFont"=hex:e8,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,\
+  00,00,cc,00,00,00,00,52,00,6f,00,62,00,6f,00,74,00,6f,00,20,00,43,00,6f,00,\
+  6e,00,64,00,65,00,6e,00,73,00,65,00,64,00,20,00,4c,00,69,00,67,00,68,00,74,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+"MenuHeight"="-300"
+"MenuWidth"="-300"
+"MessageFont"=hex:e8,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,\
+  00,00,00,01,00,00,05,00,52,00,6f,00,62,00,6f,00,74,00,6f,00,20,00,43,00,6f,\
+  00,6e,00,64,00,65,00,6e,00,73,00,65,00,64,00,00,00,00,00,00,00,00,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+"ScrollHeight"="-225"
+"ScrollWidth"="-225"
+"Shell Icon Size"="48"
+"SmCaptionFont"=hex:e8,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,\
+  00,00,00,00,01,00,00,05,00,52,00,6f,00,62,00,6f,00,74,00,6f,00,20,00,43,00,\
+  6f,00,6e,00,64,00,65,00,6e,00,73,00,65,00,64,00,00,00,00,00,00,00,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+"SmCaptionHeight"="-330"
+"SmCaptionWidth"="-330"
+"StatusFont"=hex:e8,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,\
+  00,00,00,01,00,00,05,00,52,00,6f,00,62,00,6f,00,74,00,6f,00,20,00,43,00,6f,\
+  00,6e,00,64,00,65,00,6e,00,73,00,65,00,64,00,00,00,00,00,00,00,00,00,00,00,\
+  00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
+"PaddedBorderWidth"="-15"
+"AppliedDPI"=dword:00000090
+"IconSpacing"="-750"
+"IconVerticalSpacing"="-750"
+"MinAnimate"="0"
+
