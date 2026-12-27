@@ -1,0 +1,143 @@
+POPUP "&Файлы"
+    MENUITEM "Имена С &ПУТЯМИ в буфер\tF12", 2018
+    MENUITEM "Только &ИМЕНА в буфер\tF11", 2017
+    MENUITEM SEPARATOR
+    MENUITEM "> Сформировать &Hash(Checksums)", 564
+    MENUITEM "Проверить Hash(&Checksums)", 565
+    MENUITEM "> Изменить &атрибуты\tAlt+A", 502
+    MENUITEM SEPARATOR
+    MENUITEM "Создать &Symlink", em_ext_symlink
+    MENUITEM "Создать Har&dlink на ФАЙЛ", em_ext_hardlink
+    MENUITEM "Создать Точку соединения", em_ext_junction
+    MENUITEM "Создать &ярлык\tCtrl+Shift+F5", 1004
+    MENUITEM SEPARATOR
+    MENUITEM "> Раз&бить файл", 560
+    MENUITEM "> Собрать &в файл", 561
+    MENUITEM "> &Упаковать\tAlt+F5", 508
+    MENUITEM "&Распаковать\tAlt+F9", 509
+    MENUITEM "&Тест архивов\tAlt+Shift+F9", 518
+    MENUITEM "&Открыть как папку\tCtrl+PgDn", 2003
+    MENUITEM SEPARATOR
+    MENUITEM "Вы&ход\tAlt+F4", 24340
+END_POPUP
+
+POPUP "&Выделение"
+    MENUITEM "Выделить по име&ни", 541
+    MENUITEM "Выделить по рас&ширению\tAlt+Num +", 527
+    MENUITEM "> Выделить &группу\tNum +", 521
+    MENUITEM "> Снять выделение групп&ы\tNum -", 522
+    MENUITEM "&Инвертировать выделение\tNum *", 525
+    MENUITEM "&Выделить всё\tCtrl+A", 523
+    MENUITEM "&Снять всё выделение\tCtrl+Num -", 524
+    MENUITEM SEPARATOR
+    MENUITEM "По&казать только выделенные", 2023
+    MENUITEM "Показать все файлы &без папок\tCtrl+B", 2026
+    MENUITEM "&Программы\tCtrl+F11", 311
+    MENUITEM "> Задать &фильтр\tCtrl+F12", 314
+    MENUITEM "Вс&е файлы\tCtrl+F10", 312
+    MENUITEM SEPARATOR
+    MENUITEM "С&охранить выделение", 530
+    MENUITEM "Восс&тановить выделение\tNum /", 529
+    MENUITEM "> Со&хранить выделение в файл", 2031
+    MENUITEM "> &Загрузить выделение из файла", 2032
+END_POPUP
+
+POPUP "&Обзор"
+    MENUITEM "&Деревом (как в Проводнике)\tCtrl+F8", 303
+    MENUITEM "> Спе&циальный\tShift+F1", 270
+    MENUITEM "&Подробный\tCtrl+F2", 302
+    MENUITEM "&Эскизами\tCtrl+Shift+F1", 269
+    MENUITEM "&Содержимое в панель\tCtrl+Q", 304
+    MENUITEM "&Новая вкладка\tCtrl+T", 3001
+    MENUITEM SEPARATOR
+    MENUITEM "Сортировать по &ИМЕНИ\tCtrl+F3", 321
+    MENUITEM "Сортировать по &ТИПУ\tCtrl+F4", 322
+    MENUITEM "Сортировать по &ВРЕМЕНИ\tCtrl+F5", 324
+    MENUITEM "Сортировать по &РАЗМЕРУ\tCtrl+F6", 323
+    MENUITEM "&Без сортировки\tCtrl+F7", 325
+    MENUITEM SEPARATOR
+    MENUITEM "В &обратном порядке", 330
+END_POPUP
+
+POPUP "&Панели"
+    MENUITEM "&Тёмный режим", 2950
+    MENUITEM "> Открыть &командную консоль", 511
+    MENUITEM SEPARATOR
+    MENUITEM "Ве&ртикальные кнопки", 2944
+    MENUITEM "> &Вертикальные кнопки настроить", 583
+    MENUITEM "> &Горизонтальные кнопоки настроить", 498
+    MENUITEM "Панели одна &над другой", 305
+    MENUITEM "&Функциональные кнопки", 2911
+    MENUITEM SEPARATOR
+    MENUITEM "Получатлель <&-> Источник\tCtrl+U", 531
+    MENUITEM "Получатель &= Источнику", 532
+    MENUITEM "Син&хронная смена папок", 2600
+    MENUITEM "&Обновить\tCtrl+R", 540
+END_POPUP
+
+POPUP "&Команды"
+    MENUITEM "&Быстрый поиск с фильтром\tCtrl+S", 2915
+    MENUITEM "> &Поиск\tAlt+F7", 501
+    MENUITEM "> Поиск отдельным про&цессом\tAlt+Shift+F7", 545
+    MENUITEM "Подсчитать занимаемое &место\tCtrl+L", 503
+    MENUITEM SEPARATOR
+    MENUITEM "> &Синхронизировать папки", 2020
+    MENUITEM "С&равнить папки\tShift+F2", 533
+    MENUITEM "Скрыть &одинаковые файлы", 534
+    MENUITEM "> Сравнить файлы по содер&жимому", 2022
+    MENUITEM SEPARATOR
+    MENUITEM "> &Групповое переименование\tCtrl+M", 2400
+    MENUITEM "Диспетчер &фоновой пересылки\tCtrl+O", 559
+    MENUITEM "Метка &диска", 505
+END_POPUP
+
+POPUP "&Сеть"
+    MENUITEM "> &Открыть общий доступ к папке", 514
+    MENUITEM "> &Закрыть общий доступ к папке", 515
+    MENUITEM "Показать ресурсы &администратора", 2204
+    MENUITEM "Показывать скрытые &файлы на сервере", 553
+    MENUITEM SEPARATOR
+    MENUITEM "> Подключить сетевой &диск", 512
+    MENUITEM "> Отключить &сетевой диск", 513
+    MENUITEM "> Соединиться с FTP &Server\tCtrl+F", 550
+    MENUITEM "> Новое &FTP-соединение\tCtrl+N", 551
+    MENUITEM "Разорвать F&TP-соединение\tCtrl+Shift+F", 552
+    MENUITEM "> Соединениться через &USB-порт", 2300
+END_POPUP
+
+POPUP "Пе&чать"
+    MENUITEM "&Очистка очереди печати", em_extapp_cprn
+    MENUITEM "Управление службой печати", em_extapp_spool
+    MENUITEM "&Апплет Принтеры", em_extapp_prnlst
+    MENUITEM "&Принтеры", 2126
+    MENUITEM "Панель &управления\tAlt+T", 2123
+    MENUITEM SEPARATOR
+    MENUITEM "> &Список файлов на печать", 2027
+    MENUITEM "> Всю &иерархию папки на печать", 2028
+    MENUITEM "&Файл на печать\tCtrl+F9", 504
+END_POPUP
+
+HELP_BREAK
+
+POPUP "&Установки"
+    MENUITEM "> Настройки", 490
+    MENUITEM "О&чистка истории", em_extapp_ch
+    MENUITEM "&Цветовые схемы панелей", em_extapp_ic
+    MENUITEM "Управление &плагинами", em_extapp_pm
+    MENUITEM "Настройка интер&фейса", em_extapp_utce
+    MENUITEM SEPARATOR
+    MENUITEM "Настройка редактора по F&4", em_extapp_f4
+    MENUITEM "> Системные &ассоциации\tF10", 507
+    MENUITEM "> &Внутренние ассоциации", 519
+    MENUITEM SEPARATOR
+    MENUITEM "&Список команд Total Commander", 2924
+    MENUITEM "Гид. Ко&манды и параметры", em_tc_com_list
+    MENUITEM "Гид. &Клавиатурные назначения", em_tc_kb_list
+    MENUITEM "Гид. Ключ&и INI-файлов", em_tc_ini_keys
+    MENUITEM "&Гид. Настройки поиска, плагинов", em_tc_extra
+    MENUITEM SEPARATOR
+    MENUITEM "Посетить форум пользователей", em_tc_forum
+    MENUITEM "О Total Commander", 690
+END_POPUP
+
+STARTMENU
