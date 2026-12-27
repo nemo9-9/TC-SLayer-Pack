@@ -1,0 +1,9 @@
+<Application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <VisualElements
+        ForegroundText="light"
+        BackgroundColor="#000000"
+        Square150x150Logo="TotalCommander-Icon.png"
+        Square70x70Logo="TotalCommander-Icon.png"
+        ShowNameOnSquare150x150Logo="off"
+	/>
+</Application>
