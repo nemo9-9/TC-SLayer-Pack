@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <tcmediainfo>
 	<options>
 		<Formats>AVI,DIVX,MPEG,MPE,MPA,DAT,MPG,ASF,VOB,MKV,OGM,M2TS,TS,MTS,MOV,WMV,MP4,3GP,WEBM,MP1,MP2,MP3,M4A,M4V,AVC,FLV,WAV,AIFF,OGG,WMA,QT,AC3,DTS,AU,D2V,RA,RM,APE,FLAC,MKA,DTSHD,DTSMA,AC3HD,EAC3,OPUS,BMP,GIF,JNG,JPEG,JPG,JPE,JPS,JP2,PCX,PNG,PSD,RLE,TIFF,TIF,TGA</Formats>
@@ -155,7 +155,7 @@
 		</column>
 		<column name="Frame Size" type="script">
 		<![CDATA[
-			if (VideoFrameWidth = '') and (VideoFrameHeight = '') then
+			if (VideoFrameWidth = '') or (VideoFrameHeight = '') then
 				Output:=''
 			else
 				Output:=VideoFrameWidth+'·'+VideoFrameHeight;
@@ -189,7 +189,7 @@
 			uses 'Common';
 			Output:='';
 			VB:=FormatBitrate(VideoBr);
-			if (VideoFrameWidth = '') and (VideoFrameHeight = '') then
+			if (VideoFrameWidth = '') or (VideoFrameHeight = '') then
 				VF:=''
 			else
 				VF:=VideoFrameWidth+'x'+VideoFrameHeight;
@@ -263,10 +263,26 @@
 		<!-- Image -->
 		<column name="Image Size" type="script">
 		<![CDATA[
-			if (ImageWidth = '') and (ImageHeight = '') then
+			if (ImageWidth = '') or (ImageHeight = '') then
 				Output:=''
 			else
 				Output:=ImageWidth+'·'+ImageHeight;
+		]]>
+		</column>
+		<column name="AspectRatio" type="script">
+		<![CDATA[
+			if (ImageWidth = '') or (ImageHeight = '') then
+				Output := ''
+//			else if Abs(ImageWidth/ImageHeight - 16/9) < 0.03 then
+//				Output := '16:9'
+//			else if Abs(ImageWidth/ImageHeight - 4/3) < 0.03 then
+//				Output := '4:3'
+//			else if Abs(ImageWidth/ImageHeight - 3/2) < 0.03 then
+//				Output := '3:2'
+//			else if Abs(ImageWidth/ImageHeight - 1/1) < 0.03 then
+//				Output := '1:1'
+			else
+				Output := Format('%.2n', ImageWidth/ImageHeight);
 		]]>
 		</column>
 	</columns>
